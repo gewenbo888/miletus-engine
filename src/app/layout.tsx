@@ -19,6 +19,7 @@ export const metadata: Metadata = {
   authors: [{ name: "Gewenbo", url: "https://psyverse.fun" }],
   alternates: { canonical: "/", languages: { en: "/", "zh-CN": "/", "x-default": "/" } },
   openGraph: {
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: "Miletus Engine · 米利都引擎" }],
     title: "Miletus Engine · 米利都引擎",
     description:
       "From myth to logos: how rational inquiry, trade, mathematics, and astronomy co-evolved into technological civilization — from ancient Ionia to the age of AI.",
@@ -29,6 +30,7 @@ export const metadata: Metadata = {
     alternateLocale: ["zh_CN"],
   },
   twitter: {
+    images: ["/twitter-image.png"],
     card: "summary_large_image",
     title: "Miletus Engine · 米利都引擎",
     description: "The birth of rational thought, natural philosophy, and technological civilization.",
