@@ -16,8 +16,14 @@ export function Footer() {
         </p>
       </div>
       <div className="border-t border-teal/10">
-        <div className="mx-auto max-w-[1500px] px-4 lg:px-8 py-4 flex flex-wrap items-center justify-between gap-2 mono text-[10px] tracking-widest uppercase text-ink-mute">
+        <div className="mx-auto max-w-[1500px] px-4 lg:px-8 py-4 flex flex-wrap items-center justify-between gap-3 mono text-[10px] tracking-widest uppercase text-ink-mute">
           <span>{bi("BUILT 2026 · IONIA → AI", "建于 2026 · 爱奥尼亚 → AI", lang)}</span>
+          <div className="flex flex-wrap gap-4">
+            <a href="https://psyverse.fun/pay?src=miletus-engine" target="_blank" rel="noopener noreferrer" className="hover:text-goldlt">{bi("Reality Sovereignty ($29/$49)", "《现实主权》(¥99/¥199)", lang)}</a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=miletus-engine" target="_blank" rel="noopener noreferrer" className="hover:text-teal">{bi("77 AI Kits ($59)", "77 套 AI 源码 ($59)", lang)}</a>
+            <a href="https://ai-for-money.psyverse.fun/?src=miletus-engine" target="_blank" rel="noopener noreferrer" className="hover:text-teal">{bi("AI for Money", "AI 搞钱配方", lang)}</a>
+            <a href="https://psyverse.fun/payment?src=miletus-engine" target="_blank" rel="noopener noreferrer" className="hover:text-teal">{bi("Payment", "统一收款", lang)}</a>
+          </div>
           <span>PART OF THE PSYVERSE · psyverse.fun</span>
         </div>
       </div>
