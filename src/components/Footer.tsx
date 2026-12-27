@@ -20,7 +20,7 @@ export function Footer() {
           <span>{bi("BUILT 2026 · IONIA → AI", "建于 2026 · 爱奥尼亚 → AI", lang)}</span>
           <div className="flex flex-wrap gap-4">
             <a href="https://psyverse.fun/pay?src=miletus-engine&sku=master" target="_blank" rel="noopener noreferrer" className="hover:text-goldlt">{bi("Reality Sovereignty ($29/$49)", "《现实主权》(¥99/¥199)", lang)}</a>
-            <a href="https://psyverse.fun/pay?src=miletus-engine&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="hover:text-teal">{bi("81 AI Kits ($59)", "81 套 AI 源码 ($59)", lang)}</a>
+            <a href="https://psyverse.fun/pay?src=miletus-engine&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="hover:text-teal">{bi("85 AI Kits ($59)", "85 套 AI 源码 ($59)", lang)}</a>
             <a href="https://ai-for-money.psyverse.fun/?src=miletus-engine" target="_blank" rel="noopener noreferrer" className="hover:text-teal">{bi("AI for Money", "AI 搞钱配方", lang)}</a>
             <a href="https://psyverse.fun/payment?src=miletus-engine" target="_blank" rel="noopener noreferrer" className="hover:text-teal">{bi("Payment", "统一收款", lang)}</a>
           </div>
