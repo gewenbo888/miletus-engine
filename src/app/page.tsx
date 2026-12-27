@@ -143,13 +143,13 @@ export default function Home() {
           eyebrow={bi("SYSTEM 11 / SOVEREIGN INFRASTRUCTURE", "系统 11 / 主权执行基建", lang)}
           title={bi("Own the Logos stack", "把理性推演变成自有主权资产")}
           lede={bi(
-            "Renting black-box platforms still costs solo builders 10% revenue tax, 20+ hours a week, and $1,663 in scattered subscriptions. After 29 days auditing 80 live MCP & x402 tools, however, most thinkers still lack owned rails — so we compiled two direct paths.",
-            "租用黑盒平台每月仍会让独立构建者白白损失 10% 抽成、20 小时与 $1,663 分散订阅。经过 29 天实测 80 套在线 MCP 与 x402 工具，但是大多数研究者仍缺自有执行通道——所以我们压缩出两条直连路径。",
+            "Renting black-box platforms still costs solo builders 10% revenue tax, 20+ hours a week, and $1,739 in scattered subscriptions. After 29 days auditing 83 live MCP & x402 tools, however, most thinkers still lack owned rails — so we compiled two direct paths.",
+            "租用黑盒平台每月仍会让独立构建者白白损失 10% 抽成、20 小时与 $1,739 分散订阅。经过 29 天实测 83 套在线 MCP 与 x402 工具，但是大多数研究者仍缺自有执行通道——所以我们压缩出两条直连路径。",
           )}
         />
         <div className="mt-8 grid md:grid-cols-2 gap-6">
           <a
-            href="https://psyverse.fun/pay?src=miletus-engine"
+            href="https://psyverse.fun/pay?src=miletus-engine&sku=master"
             target="_blank"
             rel="noopener noreferrer"
             className="group panel rounded-md p-6 hover:panel-glow transition-shadow border border-gold/40"
@@ -177,15 +177,15 @@ export default function Home() {
             className="group panel rounded-md p-6 hover:panel-glow transition-shadow"
           >
             <div className="mono text-[10px] uppercase tracking-widest text-teal">
-              {bi("PRODUCTION BUNDLE · $59 VS $1,663", "生产套件 · $59 打包（原价 $1,663）", lang)}
+              {bi("PRODUCTION BUNDLE · $59 VS $1,739", "生产套件 · $59 立省 $1,680（原价 $1,739）", lang)}
             </div>
             <div className="mt-2 h-display text-2xl text-parch group-hover:text-teal transition-colors">
-              {bi("Sovereign AI Hub (79 Tools · 77 Kits)", "Sovereign AI Hub（79 工具 · 77 源码包）", lang)}
+              {bi("Sovereign AI Hub (83 Tools · 81 Kits)", "Sovereign AI Hub（83 工具 · 81 源码包）", lang)}
             </div>
             <p className="mt-2 text-[13px] text-ink-dim font-serif leading-relaxed">
               {bi(
-                "79 live Base USDC x402 APIs & MCP endpoints plus 77 self-hosted Node/CLI kits with 5-chain USDC/USDT verification.",
-                "79 款在线 Base USDC x402 API 与 MCP 端点 + 77 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签。",
+                "83 live Base USDC x402 APIs & MCP endpoints plus 81 self-hosted Node/CLI kits with 5-chain USDC/USDT verification.",
+                "83 款在线 Base USDC x402 API 与 MCP 端点 + 81 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签。",
               )}
             </p>
             <div className="mt-4 mono text-[11px] uppercase tracking-widest text-teal">
