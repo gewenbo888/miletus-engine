@@ -143,57 +143,60 @@ export default function Home() {
           eyebrow={bi("SYSTEM 11 / SOVEREIGN INFRASTRUCTURE", "系统 11 / 主权执行基建", lang)}
           title={bi("Own the Logos stack", "把理性推演变成自有主权资产")}
           lede={bi(
-            "Renting black-box platforms still costs solo builders 10% revenue tax, 20+ hours a week, and $1,815 in scattered subscriptions. After 29 days auditing 87 live MCP & x402 tools, however, most thinkers still lack owned rails — so we compiled two direct paths.",
-            "租用黑盒平台每月仍会让独立构建者白白损失 10% 抽成、20 小时与 $1,815 分散订阅。经过 29 天实测 87 套在线 MCP 与 x402 工具，但是大多数研究者仍缺自有执行通道——所以我们压缩出两条直连路径。",
+            "Renting black-box platforms still costs solo builders 10% revenue tax, 20+ hours a week, and $2,214 in scattered subscriptions. After 29 days auditing 108 live MCP & x402 tools, start with the $9 Top-5 Starter Pack (save $86) or unlock All 106 Kits for $59 (save $2,155).",
+            "租用黑盒平台每月仍会让独立构建者白白损失 10% 抽成、20 小时与 $2,214 分散订阅。经过 29 天实测 108 套在线 MCP 与 x402 工具，第 1 步先拿 $9 核心 5 件套 Starter Pack（省 $86），或直接解锁 All-106-Kit（$59 省 $2,155）。",
           )}
         />
         <div className="mt-8 grid md:grid-cols-2 gap-6">
           <a
-            href="https://psyverse.fun/pay?src=miletus-engine&sku=master"
+            href="https://sovereign-ai.psyverse.fun/?src=miletus-engine&tier=starter#bundle-checkout"
             target="_blank"
             rel="noopener noreferrer"
             className="group panel rounded-md p-6 hover:panel-glow transition-shadow border border-gold/40"
           >
             <div className="mono text-[10px] uppercase tracking-widest text-goldlt">
-              {bi("MASTER EDITION · $29 / $49 · 1V1 $499", "五卷全集 · ¥99 / ¥199 · 1v1 ¥2,999", lang)}
+              {bi("TOP-5 STARTER PACK · $9 VS $95 (SAVE $86)", "核心 5 件套 · $9 对比 $95（立省 $86）", lang)}
             </div>
             <div className="mt-2 h-display text-2xl text-parch group-hover:text-goldlt transition-colors">
-              {bi("Reality Sovereignty", "《现实主权：一人工业联合体》", lang)}
+              {bi("$9 Top-5 Starter Pack (ZIP)", "Sovereign AI 核心 5 件套 ($9)", lang)}
             </div>
             <p className="mt-2 text-[13px] text-ink-dim font-serif leading-relaxed">
               {bi(
-                "180,000-word 5-volume treatise + offline Web-Book + Obsidian dual-link vault for building an autonomous AI-native operation.",
-                "18 万字五卷本实践论 + 离线交互 Web-Book + Obsidian 双链知识库，面向个人工业联合体与硅基智能体架构。",
+                "CacheMint + TokenMargin + PayRail + ShipGuard + SkillGuard MIT source kits with instant 5-chain USDC/USDT, PayPal & QR delivery.",
+                "打包 CacheMint + TokenMargin + PayRail + ShipGuard + SkillGuard 生产源码，支持 5 链 USDC/USDT、PayPal 与微信 ¥65 秒发。",
               )}
             </p>
             <div className="mt-4 mono text-[11px] uppercase tracking-widest text-goldlt">
-              {bi("Unlock via psyverse.fun/pay →", "前往数字自贩机解锁 →", lang)}
+              {bi("Unlock $9 Starter Pack →", "立即解锁 $9 核心 5 件套 →", lang)}
             </div>
           </a>
           <a
-            href="https://sovereign-ai.psyverse.fun/?src=miletus-engine"
+            href="https://psyverse.fun/pay?src=miletus-engine&sku=sovereign-ai#arsenal"
             target="_blank"
             rel="noopener noreferrer"
             className="group panel rounded-md p-6 hover:panel-glow transition-shadow"
           >
             <div className="mono text-[10px] uppercase tracking-widest text-teal">
-              {bi("PRODUCTION BUNDLE · $59 VS $1,815", "生产套件 · $59 立省 $1,756（原价 $1,815）", lang)}
+              {bi("FULL BUNDLE · $59 VS $2,214 (SAVE $2,155)", "全栈套件 · $59 对比 $2,214（立省 $2,155）", lang)}
             </div>
             <div className="mt-2 h-display text-2xl text-parch group-hover:text-teal transition-colors">
-              {bi("Sovereign AI Hub (87 Tools · 85 Kits)", "Sovereign AI Hub（87 工具 · 85 源码包）", lang)}
+              {bi("Sovereign AI Hub (108 Tools · 106 Kits)", "Sovereign AI Hub（108 工具 · 106 源码包）", lang)}
             </div>
             <p className="mt-2 text-[13px] text-ink-dim font-serif leading-relaxed">
               {bi(
-                "87 live Base USDC x402 APIs & MCP endpoints plus 85 self-hosted Node/CLI kits with 5-chain USDC/USDT verification.",
-                "87 款在线 Base USDC x402 API 与 MCP 端点 + 85 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签。",
+                "108 live Base USDC x402 APIs & MCP endpoints plus 106 self-hosted Node/CLI kits with 5-chain USDC/USDT verification.",
+                "108 款在线 Base USDC x402 API 与 MCP 端点 + 106 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签。",
               )}
             </p>
             <div className="mt-4 mono text-[11px] uppercase tracking-widest text-teal">
-              {bi("Open Sovereign AI Hub →", "进入 Sovereign AI Hub →", lang)}
+              {bi("Unlock All 106 Kits ($59) →", "解锁 All-106-Kit ($59) →", lang)}
             </div>
           </a>
         </div>
         <div className="mt-5 flex flex-wrap gap-6 mono text-[11px] uppercase tracking-widest text-ink-mute">
+          <a href="https://psyverse.fun/pay?src=miletus-engine&sku=master" target="_blank" rel="noopener noreferrer" className="hover:text-goldlt transition-colors">
+            {bi("Reality Sovereignty ($29/$49) ↗", "《现实主权》数字自贩机 (¥99/¥199) ↗", lang)}
+          </a>
           <a href="https://ai-for-money.psyverse.fun/?src=miletus-engine" target="_blank" rel="noopener noreferrer" className="hover:text-teal transition-colors">
             {bi("AI for Money Playbooks ↗", "AI 搞钱实战配方库 ↗", lang)}
           </a>
